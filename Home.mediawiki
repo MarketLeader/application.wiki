@@ -1,3 +1,3 @@
 Welcome to the track wiki!
 
-[[https://user-images.githubusercontent.com/36441664/84323196-8ef8ab80-aba0-11ea-8483-6aa7973ce90d.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/84323196-8ef8ab80-aba0-11ea-8483-6aa7973ce90d.png wisth=700>|https://github.com/chetabahana/chetabahana.github.io/wiki/Application#konsep]]
